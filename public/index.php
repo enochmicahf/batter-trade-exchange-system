@@ -14,6 +14,12 @@ $router->add('/products', '../templates/products.php');
 $router->add('/trades/propose', '../templates/propose-trade.php');
 $router->add('/trades', '../templates/trades.php');
 
+$router->add('/submit-complaint', '../templates/submit-complaint.php');
+$router->add('/my-complaints', '../templates/my-complaints.php');
+$router->add('/view-complaint', '../templates/view-complaint.php');
+$router->add('/admin-dashboard', '../templates/admin-dashboard.php');
+$router->add('/reports', '../templates/reports.php');
+
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if ($_SERVER['REQUEST_URI'] === '/register') {
@@ -34,6 +40,18 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
     if ($_SERVER['REQUEST_URI'] === '/trades/action') {
         require '../src/controllers/trade_action.php';
+        exit;
+    }
+    if ($_SERVER['REQUEST_URI'] === '/submit-complaint') {
+        require '../src/controllers/submit_complaint.php';
+        exit;
+    }
+    if ($_SERVER['REQUEST_URI'] === '/update-complaint') {
+        require '../src/controllers/update_complaint.php';
+        exit;
+    }
+    if ($_SERVER['REQUEST_URI'] === '/submit-feedback') {
+        require '../src/controllers/submit_feedback.php';
         exit;
     }
 }

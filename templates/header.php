@@ -1,4 +1,13 @@
-<?php session_start(); ?>
+<?php
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+require_once '../src/complaints.php';
+$notifications = [];
+if (isset($_SESSION['user_id'])) {
+    $notifications = get_user_notifications($_SESSION['user_id']);
+}
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -10,12 +19,17 @@
 <body>
     <header>
         <div class="container">
-            <h1><a href="/">Digital Barter & Trade</a></h1>
+            <h1><a href="/">KIU Student Complaint System</a></h1>
             <nav>
                 <a href="/">Home</a>
-                <a href="/products">Products</a>
                 <?php if (isset($_SESSION['user_id'])): ?>
-                    <a href="/trades">My Trades</a>
+                    <?php if ($_SESSION['role'] === 'student'): ?>
+                        <a href="/submit-complaint">Submit Complaint</a>
+                        <a href="/my-complaints">My Complaints</a>
+                    <?php else: ?>
+                        <a href="/admin-dashboard">Admin Dashboard</a>
+                        <a href="/reports">Reports</a>
+                    <?php endif; ?>
                     <a href="/logout">Logout</a>
                 <?php else: ?>
                     <a href="/login">Login</a>
@@ -25,3 +39,11 @@
         </div>
     </header>
     <div class="container">
+        <?php foreach ($notifications as $notif): ?>
+            <?php if (!$notif['is_read']): ?>
+                <div class="notification" style="background: #eef; border: 1px solid #ccf; padding: 10px; margin-bottom: 10px;">
+                    <?= htmlspecialchars($notif['message']) ?>
+                    <small>(<?= $notif['created_at'] ?>)</small>
+                </div>
+            <?php endif; ?>
+        <?php endforeach; ?>
