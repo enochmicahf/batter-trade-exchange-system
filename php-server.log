@@ -1,1 +1,37 @@
-[Thu Oct  9 13:29:39 2025] PHP 8.3.6 Development Server (http://localhost:8000) started
+[Sun Mar  8 07:19:22 2026] PHP 8.3.6 Development Server (http://localhost:8000) started
+[Sun Mar  8 07:19:59 2026] [::1]:52168 Accepted
+[Sun Mar  8 07:19:59 2026] [::1]:52168 [200]: GET /
+[Sun Mar  8 07:19:59 2026] [::1]:52168 Closing
+[Sun Mar  8 07:19:59 2026] [::1]:52176 Accepted
+[Sun Mar  8 07:19:59 2026] [::1]:52176 [200]: GET /css/style.css
+[Sun Mar  8 07:19:59 2026] [::1]:52176 Closing
+[Sun Mar  8 07:19:59 2026] [::1]:57386 Accepted
+[Sun Mar  8 07:19:59 2026] [::1]:57386 [200]: GET /register
+[Sun Mar  8 07:19:59 2026] [::1]:57386 Closing
+[Sun Mar  8 07:19:59 2026] [::1]:57402 Accepted
+[Sun Mar  8 07:19:59 2026] [::1]:57402 [200]: GET /css/style.css
+[Sun Mar  8 07:19:59 2026] [::1]:57402 Closing
+[Sun Mar  8 07:20:00 2026] [::1]:57412 Accepted
+[Sun Mar  8 07:20:00 2026] [::1]:57412 [200]: GET /login
+[Sun Mar  8 07:20:00 2026] [::1]:57412 Closing
+[Sun Mar  8 07:20:00 2026] [::1]:57414 Accepted
+[Sun Mar  8 07:20:00 2026] [::1]:57414 [200]: GET /css/style.css
+[Sun Mar  8 07:20:00 2026] [::1]:57414 Closing
+[Sun Mar  8 07:21:30 2026] [::1]:46118 Accepted
+[Sun Mar  8 07:21:30 2026] [::1]:46118 [200]: GET /
+[Sun Mar  8 07:21:30 2026] [::1]:46118 Closing
+[Sun Mar  8 07:21:30 2026] [::1]:46134 Accepted
+[Sun Mar  8 07:21:30 2026] [::1]:46134 [200]: GET /css/style.css
+[Sun Mar  8 07:21:30 2026] [::1]:46134 Closing
+[Sun Mar  8 07:21:30 2026] [::1]:46136 Accepted
+[Sun Mar  8 07:21:30 2026] [::1]:46136 [200]: GET /register
+[Sun Mar  8 07:21:30 2026] [::1]:46136 Closing
+[Sun Mar  8 07:21:30 2026] [::1]:46150 Accepted
+[Sun Mar  8 07:21:30 2026] [::1]:46150 [200]: GET /css/style.css
+[Sun Mar  8 07:21:30 2026] [::1]:46150 Closing
+[Sun Mar  8 07:21:30 2026] [::1]:46158 Accepted
+[Sun Mar  8 07:21:30 2026] [::1]:46158 [200]: GET /login
+[Sun Mar  8 07:21:30 2026] [::1]:46158 Closing
+[Sun Mar  8 07:21:30 2026] [::1]:46164 Accepted
+[Sun Mar  8 07:21:30 2026] [::1]:46164 [200]: GET /css/style.css
+[Sun Mar  8 07:21:30 2026] [::1]:46164 Closing
